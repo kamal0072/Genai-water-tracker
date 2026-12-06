@@ -1,0 +1,23 @@
+langchain==0.1.12
+llama-index
+# frameworkd for model
+langchain-groq
+
+# backend for API
+fastapi==0.109.2
+uvicorn==0.27.0.post1
+
+# Database setup
+sqlalchemy==2.0.27
+sqlite-utils
+
+loguru
+
+# Task Schedular
+apscheduler
+
+# CLI interaction
+typer==0.9.0
+
+# library for UI (optional)
+streamlit==1.31.1
